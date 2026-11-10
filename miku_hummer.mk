@@ -10,14 +10,16 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 # Inherit from hummer device
 $(call inherit-product, device/oneplus/hummer/device.mk)
 
-# Inherit some common Lineage stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Inherit some common Miku UI stuff.
+$(call inherit-product, vendor/miku/build/product/miku_product.mk)
 
-PRODUCT_NAME := lineage_hummer
+PRODUCT_NAME := miku_hummer
 PRODUCT_DEVICE := hummer
 PRODUCT_MANUFACTURER := OnePlus
 PRODUCT_BRAND := OnePlus
 PRODUCT_MODEL := PKR110
+
+MIKU_MASTER := awa-xaga
 
 PRODUCT_GMS_CLIENTID_BASE := android-oneplus
 
